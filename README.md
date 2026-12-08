@@ -1,5 +1,11 @@
 # Golden Boot FC — Mini Soccer
 
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+![rank](https://make.fun/badge/best-soccer-game-20261207-1600/xxx1211-Eric/golden-boot-fc-soccer/rank.svg)
+![reward](https://make.fun/badge/best-soccer-game-20261207-1600/xxx1211-Eric/golden-boot-fc-soccer/reward.svg)
+
+Entry for the [make.fun "Make the best soccer game" bounty](https://make.fun/bounty/best-soccer-game-20261207-1600).
+
 A complete, original, self-contained **4 v 4** browser soccer game: 90
 seconds, two full teams with goalkeepers, passing, player switching,
 charged shots, tackling, interceptions, keeper catches and distribution,
